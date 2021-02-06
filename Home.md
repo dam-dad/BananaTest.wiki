@@ -1,6 +1,6 @@
 <ins>**Presentación**</ins>
 
-Bienvenido a la wiki de *BananaTest*, una aplicación de escritorio que sirve como herramienta de exámenes.
+Bienvenido a la wiki de  **BananaTest**, una aplicación de escritorio que sirve como herramienta de exámenes.
 
 <ins>Inntegrantes</ins>
 
