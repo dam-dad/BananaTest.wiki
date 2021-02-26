@@ -12,7 +12,7 @@ Este proyecto esta formado por un solo equipo de cuatro personas:
 
 ***
 
- # <ins>**Modo de uso**</ins>
+ # <ins>**Elementos de la aplicación**</ins>
 
 
 ***
@@ -43,9 +43,18 @@ La barra de menú cuenta con tres items:
 ***
 
 
-### <ins>**Pestaña preguntas**</ins>
+### <ins>**Pestaña Exámenes**</ins>
 
-La pestaña preguntas no
+La pestaña **Exámenes** está dividida en tres paneles. A continuación se describe el contenido de cada uno de los paneles, ordenando los elementos desde la parte superior a la inferior:
+
+* Panel Izquierdo:
+1. Botón Crear: Botón que permite crear un nuevo examen. 
+2. Botón Borrar: Botón que permite borrar el examen que esté seleccionado del listado de exámenes.
+3. Botón Modificar: Botón que permite modificar el examen que este seleccionado del listado de exámenes.
+4. Buscador de exámenes: Cuadro de texto con filtro incorporado para buscar exámenes.
+5. Listado de exámenes: Listado que muestra todos los exámenes.
+
+****
 
 
 
