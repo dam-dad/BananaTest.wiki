@@ -54,6 +54,12 @@ La pestaña **Exámenes** está dividida en tres paneles. A continuación se des
 4. Buscador de exámenes: Cuadro de texto con filtro incorporado para buscar exámenes.
 5. Listado de exámenes: Listado que muestra todos los exámenes.
 
+* Panel Central:
+1. Descripción del examen: Bloque de texto no editable que muestra la descripción del examen seleccionado.
+2. Botón Añadir Pregunta: 
+3. Listado de preguntas: Listado que muestra todas las preguntas que contiene el examen seleccionado.
+4. 
+
 ****
 
 
