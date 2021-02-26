@@ -56,12 +56,20 @@ La pestaña **Exámenes** está dividida en tres paneles. A continuación se des
 
 * Panel Central:
 1. Descripción del examen: Bloque de texto no editable que muestra la descripción del examen seleccionado.
-2. Botón Añadir Pregunta: 
+2. Botón Añadir Pregunta: Botón que permite añadir una pregunta de la base de datos al examen seleccionado.
 3. Listado de preguntas: Listado que muestra todas las preguntas que contiene el examen seleccionado.
-4. 
+4. Botones Posición de Preguntas: Botones que sirven para eliminar o modificar la posición de las preguntas del examen seleccionado.
 
-****
+* Panel Derecho:
+1. Puntuación de la pregunta: Bloque de texto en el que aparecerá la puntuación de la pregunta seleccionada. Puede ser editado.
+2. Actualizar puntuación: Botón que actualiza la puntuación asignada a la pregunta seleccionada.
+3. Vista previa de pregunta: Permite visualizar la pregunta seleccionada, con todas sus respuestas.
 
+***
+
+### <ins>**Pestaña Preguntas**</ins>
+
+La pestaña **Preguntas** está dividida en tres paneles. A continuación se describe el contenido de cada uno de los paneles, ordenando los elementos desde la parte superior a la inferior:
 
 
 
