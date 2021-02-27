@@ -1,6 +1,6 @@
 #  <ins>**Presentación**</ins>
 
-Bienvenido a la wiki de  **BananaTest**, una aplicación de escritorio que sirve como herramienta para crear y generar exámenes.
+Bienvenido a la Wiki de  **BananaTest**, una aplicación de escritorio que sirve como herramienta para crear y generar exámenes.
 
 ### <ins>**Integrantes**</ins>
 
