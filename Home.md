@@ -1,6 +1,6 @@
 #  <ins>**Presentación**</ins>
 
-Bienvenido a la wiki de  **BananaTest**, una aplicación de escritorio que sirve como herramienta de exámenes.
+Bienvenido a la wiki de  **BananaTest**, una aplicación de escritorio que sirve como herramienta para crear y generar exámenes.
 
 ### <ins>**Integrantes**</ins>
 
@@ -16,6 +16,25 @@ Este proyecto esta formado por un solo equipo de cuatro personas:
 
 
 ***
+### <ins>**Inicio de sesión**</ins>
+
+Al iniciar la aplicación, se nos abrirá una ventana en la que podemos introducir los datos de nuestro usuario y servidor.
+
+1. Datos del servidor:
+* Dirección del servidor.
+* Usuario del servidor.
+* Contraseña del servidor.
+
+2. Datos del usuario.
+* Usuario del profesor.
+* Contraseña del profesor.
+
+![inicio](https://user-images.githubusercontent.com/35785741/109393721-56118a00-791b-11eb-88af-16f2967b53cd.png)
+
+:bangbang: NOTA :bangbang: : en caso de ser la primera vez que se abre la aplicación, se mostrará una pantalla 
+desde la cual se crea toda la base de datos desde cero.
+
+
 
 
 ### <ins>**Barra de menu**</ins>
