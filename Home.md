@@ -72,17 +72,18 @@ La pestaña **Exámenes** está dividida en tres paneles. A continuación se des
 La pestaña **Preguntas** está dividida en tres paneles. A continuación se describe el contenido de cada uno de los paneles, ordenando los elementos desde la parte superior a la inferior:
 
 * Panel Izquierdo:
-1. Botón Crear nueva pregunta:
-2. Borrar pregunta seleccionada:
-3. Buscador con filtro de preguntas:
-4. Listado de preguntas:
+1. Botón Crear nueva pregunta: Botón que permite crear nuevas preguntas, seleccionando el tipo de la misma, el titulo y sus respuestas.
+2. Borrar pregunta seleccionada: Botón que permite borrar la pregunta seleccionada.
+3. Buscador con filtro de preguntas: Cuadro de texto con filtro incorporado para buscar preguntas.
+4. Listado de preguntas: Listado que muestra todos los exámenes.
 
 * Panel Editar pregunta:
-1. Botón Aplicar Cambios:
-2. 
-3.
+1. Botón Aplicar Cambios: Botón que aplica los cambios realizados a la pregunta seleccionada.
+2. Pregunta: Título de la pregunta.
+3. Respuesta: Título de la respuesta.
 
 * Panel Vista Previa de la pregunta:
+1. Vista previa de la pregunta: Permite visualizar la forma final de la pregunta que se esta creando.
 
 
 
