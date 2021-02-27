@@ -34,6 +34,8 @@ Al iniciar la aplicación, se nos abrirá una ventana en la que podemos introduc
 :bangbang: NOTA :bangbang: : en caso de ser la primera vez que se abre la aplicación, se mostrará una pantalla 
 desde la cual se crea toda la base de datos desde cero.
 
+![bienvenida](https://user-images.githubusercontent.com/35785741/109393938-56f6eb80-791c-11eb-86d4-bcc900d5404c.png)
+
 
 
 
