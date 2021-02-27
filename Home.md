@@ -54,16 +54,22 @@ La pestaña **Exámenes** está dividida en tres paneles. A continuación se des
 4. Buscador de exámenes: Cuadro de texto con filtro incorporado para buscar exámenes.
 5. Listado de exámenes: Listado que muestra todos los exámenes.
 
+![examenes](https://user-images.githubusercontent.com/35785741/109392146-74bf5300-7912-11eb-96d7-6307d833b674.png)
+
 * Panel Central:
 1. Descripción del examen: Bloque de texto no editable que muestra la descripción del examen seleccionado.
 2. Botón Añadir Pregunta: Botón que permite añadir una pregunta de la base de datos al examen seleccionado.
 3. Listado de preguntas: Listado que muestra todas las preguntas que contiene el examen seleccionado.
 4. Botones Posición de Preguntas: Botones que sirven para eliminar o modificar la posición de las preguntas del examen seleccionado.
 
+![examenes2](https://user-images.githubusercontent.com/35785741/109392230-e26b7f00-7912-11eb-8a67-315a51ab8a0a.png)
+
 * Panel Derecho:
 1. Puntuación de la pregunta: Bloque de texto en el que aparecerá la puntuación de la pregunta seleccionada. Puede ser editado.
 2. Actualizar puntuación: Botón que actualiza la puntuación asignada a la pregunta seleccionada.
 3. Vista previa de pregunta: Permite visualizar la pregunta seleccionada, con todas sus respuestas.
+
+![examenes3](https://user-images.githubusercontent.com/35785741/109392293-34140980-7913-11eb-861f-793d6933f806.png)
 
 ***
 
@@ -77,13 +83,19 @@ La pestaña **Preguntas** está dividida en tres paneles. A continuación se des
 3. Buscador con filtro de preguntas: Cuadro de texto con filtro incorporado para buscar preguntas.
 4. Listado de preguntas: Listado que muestra todos los exámenes.
 
+![preguntas1](https://user-images.githubusercontent.com/35785741/109393449-9839cc00-7919-11eb-806d-d38cb19af7fa.png)
+
 * Panel Editar pregunta:
 1. Botón Aplicar Cambios: Botón que aplica los cambios realizados a la pregunta seleccionada.
 2. Pregunta: Título de la pregunta.
 3. Respuesta: Título de la respuesta.
 
+![preguntas2](https://user-images.githubusercontent.com/35785741/109393479-d931e080-7919-11eb-8568-706637017e3e.png)
+
 * Panel Vista Previa de la pregunta:
 1. Vista previa de la pregunta: Permite visualizar la forma final de la pregunta que se esta creando.
+
+![pregunta3](https://user-images.githubusercontent.com/35785741/109393509-0f6f6000-791a-11eb-99c5-c7cb5b3dd88d.png)
 
 
 
